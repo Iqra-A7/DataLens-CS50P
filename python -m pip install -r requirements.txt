@@ -1,0 +1,4 @@
+name,department,score,attendance
+Ava,Data Science,88,92
+Noah,Computer Science,76,85
+Mia,Data Science,91,96
