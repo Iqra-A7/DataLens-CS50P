@@ -1,36 +1,54 @@
-# DataLens – CSV Data Analyzer
+# DataLens - CSV Data Analyzer
 
-#### Video Demo: TODO
+#### Video Demo: YOUR_VIDEO_URL
 
-#### Description
+#### Description:
 
-DataLens is a Python command-line application for exploring and cleaning CSV datasets. It is designed to make common first steps in data analysis easier to perform without requiring a spreadsheet application.
+DataLens is a Python-based command-line CSV data
+analysis application developed as my CS50P final project.
 
-The finished program should allow a user to load a CSV file, inspect its columns and records, identify missing values and duplicate rows, calculate summary statistics for numeric columns, search or filter records, and export a cleaned dataset. The original input file should remain unchanged.
+[Explain the purpose of the application.]
 
-## Files
+## Features
 
-- `project.py` contains the application entry point and the main data-processing functions.
-- `test_project.py` contains pytest tests for important functions. Add more tests for invalid paths, empty files, missing columns, and non-numeric values.
-- `data/sample_students.csv` is a small sample dataset for testing.
-- `requirements.txt` lists the Python packages needed to run the tests.
-- `.gitignore` excludes generated Python and virtual-environment files from Git.
+- Load CSV files.
+- Display the first five rows.
+- Count missing values.
+- Detect duplicate records.
+- Calculate numerical statistics.
+- Clean datasets.
+- Export processed CSV files.
 
-## Design decisions
+## Technologies
 
-The project uses Python's built-in `csv` module so that reading and writing CSV files does not require a large external dependency. The analysis functions are kept separate from `main()` so they can be tested independently. The program should avoid modifying the original dataset and should write cleaned data to a separate output file.
+- Python
+- CSV module
+- pathlib
+- pytest
 
-## Installation
+## Project Files
 
-1. Create and activate a virtual environment.
-2. Install dependencies with `pip install -r requirements.txt`.
-3. Run the application with `python project.py`.
-4. Run tests with `pytest -q`.
+### project.py
+Explain your functions and main menu.
 
-## Usage
+### test_project.py
+Explain your automated tests.
 
-TODO: Explain the completed menu, supported operations, and an example workflow.
+### requirements.txt
+Lists project dependencies.
 
-## Limitations and future improvements
+### data/
+Contains the sample CSV dataset.
 
-TODO: Document any limitations in your implementation and possible improvements, such as charts, support for larger files, and additional data validation.
+## Design Decisions
+
+Explain why you chose Python's built-in CSV
+module and a command-line interface.
+
+## How to Run
+
+python project.py
+
+## How to Test
+
+python -m pytest -q
